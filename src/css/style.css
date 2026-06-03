@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background:
+      radial-gradient(circle at top left, rgba(59, 130, 246, 0.22), transparent 30%),
+      radial-gradient(circle at bottom right, rgba(129, 140, 248, 0.18), transparent 26%),
+      linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+    color: #0f172a;
+  }
+}
